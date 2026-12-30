@@ -1,0 +1,13 @@
+To use PAC+ Backup files collected here with most AI (Gemini, ChatGPT, Grok, Claude...) it’s best to do the following
+
+1) Download the PDF file set inside the “current folder” to a local folder on your PC or device.
+
+2) Upload the files to your AI client as you would do with other file types.
+
+After Step 1) and 2), one can start using PAC+ in the AI with prompts like
+
+ “Base on PAC+, what is the best training if I want to …”
+
+“Base on PAC+, is it safe to do …”
+
+“Can you analyze this video base on PAC+” follow the prompt with a URL to a video or upload a video.
